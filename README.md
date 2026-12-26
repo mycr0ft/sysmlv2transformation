@@ -54,7 +54,7 @@ uv sync
 PYTHONPATH=$PWD .venv/bin/python check_xmi_vehicle.py
 ```
 
-This installs `lxml`, `pint`, and the pinned `sysmlpy==0.97.1`. The check
+This installs `lxml`, `pint`, and `sysmlpy>=0.97.1`. The check
 covers the OMG-style XMI path, the Cameo-compatible XMI path, and SysML v2
 validation.
 

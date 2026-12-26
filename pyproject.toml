@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
     "lxml>=6.1,<7",
     "pint>=0.26,<1",
-    "sysmlpy==0.97.1",
+    "sysmlpy>=0.97.1",
     "diagramboxes @ git+https://github.com/mycr0ft/diagramboxes.git",
 ]
 
